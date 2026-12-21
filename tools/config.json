@@ -1,0 +1,33 @@
+{
+ "n": 3684,
+ "name": "Hiking & Backpacking Field Practice Coach",
+ "function": "plans a gentle field-practice routine for backpacking days: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#d97706",
+ "layout": "dial",
+ "port": 36840,
+ "defaults": [
+  3.0,
+  70.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  3.5,
+  24.0,
+  52.5,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 14 H58 V62 L96 78 V100 H34Z\" fill=\"#d97706\"/><path d=\"M28 100 H102\" stroke=\"#d97706\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
